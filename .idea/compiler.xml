@@ -8,6 +8,7 @@
         <outputRelativeToContentRoot value="true" />
         <module name="MavenDemo" />
         <module name="CoreDemo" />
+        <module name="SpringCore" />
         <module name="demo" />
       </profile>
     </annotationProcessing>
